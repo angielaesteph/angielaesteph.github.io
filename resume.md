@@ -10,6 +10,7 @@ Graduate student pursuing a Master of Energy and Environmental Management and GI
 **University of Connecticut** - Storrs, CT  
 Master of Energy & Environmental Management (MEEM) | Expected December 2026
 GIS Certificate | Expected December 2026  
+
 **Texas A&M University** - Corpus Christi, TX  
 Bachelor of Science, Biomedical Science | Graduated August 2013
 # Work Experience 
